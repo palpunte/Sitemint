@@ -1,0 +1,9 @@
+{
+  "title": "Core dump epidemiology: fixing an 18-year-old bug",
+  "url": "https://openai.com/index/core-dump-epidemiology-data-infrastructure-bug",
+  "published": "2026-06-30T00:00:00+00:00",
+  "summary": "OpenAI engineers used large-scale core dump analysis to debug rare infrastructure crashes, uncovering both a hardware fault and a long-standing software bug.",
+  "source": "openai",
+  "hash": "8c5e15f59794c3b9",
+  "collected_at": "2026-07-01T22:12:37.765873+00:00"
+}

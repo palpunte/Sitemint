@@ -1,0 +1,9 @@
+{
+  "title": "FLORA: A deep learning approach to predict forest attributes from heterogeneous LiDAR data",
+  "url": "http://arxiv.org/abs/2606.32023v1",
+  "published": "2026-06-30T17:52:28Z",
+  "summary": "Forest attributes are essential for national-scale resource monitoring. Airborne LiDAR metrics are among the auxiliary variables most strongly correlated with forest attributes used in National Forest Inventory (NFI) estimates. However, producing wall-to-wall predictions remains challenging when LiDAR data are acquired under heterogeneous conditions. As national LiDAR programs expand across Europe, variability in sensors, flight parameters, seasons, and scan angles limits the robustness of exist",
+  "source": "arxiv",
+  "hash": "2983a4e587aba576",
+  "collected_at": "2026-07-01T22:12:37.765190+00:00"
+}

@@ -1,0 +1,9 @@
+{
+  "title": "SemRF: A Semantic Reference Frame for Residual-Stream Dynamics in Language Models",
+  "url": "http://arxiv.org/abs/2606.32022v1",
+  "published": "2026-06-30T17:52:22Z",
+  "summary": "Residual-stream analysis asks how language-model computation evolves across depth, but intermediate decoding requires comparable readout coordinates across layers. If embedding anchors and unembedding readout disagree on the chosen span, apparent motion may reflect measurement drift rather than computation. We introduce \\emph{Semantic Reference Frames} (SemRF), an anchor-based formalism separating semantic measurement from residual dynamics. A SemRF fixes anchors and measures states against them",
+  "source": "arxiv",
+  "hash": "fc76dc668ff5ff80",
+  "collected_at": "2026-07-01T22:12:37.765197+00:00"
+}

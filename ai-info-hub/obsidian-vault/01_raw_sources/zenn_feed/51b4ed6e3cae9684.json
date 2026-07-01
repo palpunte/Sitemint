@@ -1,0 +1,9 @@
+{
+  "title": "C#のDisposeを深掘りする：GC、finalizer、UnityEngine.Objectの破棄を整理する",
+  "url": "https://zenn.dev/gamedev_toollab/articles/4fceb9127d8085",
+  "published": "2026-07-01T01:00:10+00:00",
+  "summary": "前提\nこの記事は Unity 6.2以降 で使う前提の内容ですが、GCまわりの説明は Unity 6.2系の公式ドキュメント確認時点 を基準にしています。将来のUnityでは実装や説明が変わる可能性があります。\nC#側の Dispose、GC、finalizer と、Unity側の UnityEngine.Object / Addressables / NativeContainer の寿命管理を混同しないための記事です。\nUnity 6.2系では、デフォルト設定ではIncremental GCが有効です。一方、System.GC.Collect() は full blocking ...",
+  "source": "zenn_feed",
+  "hash": "51b4ed6e3cae9684",
+  "collected_at": "2026-07-01T22:12:37.765517+00:00"
+}

@@ -1,0 +1,9 @@
+{
+  "title": "投機的デコーディングによる推論高速化（Eagle3・DFlash・DSpark）",
+  "url": "https://zenn.dev/syurenuko/articles/b31d9d63035c9c",
+  "published": "2026-07-01T04:09:25+00:00",
+  "summary": "ここ最近、立て続けに投機的デコーディングの手法が出てきているので、備忘録も兼ねて記事にまとめました。投機的デコーディングの概要をふまえた上で、EAGLE-3、DFlash、DSpark という3つの発展的な手法について紹介します。\n\n はじめに：投機的デコーディングとは何か？\n投機的デコーディング（Speculative Decoding）は、大規模言語モデル（LLM）の推論を高速化するための手法で、2022年末から2023年初頭にかけてGoogle Research と DeepMind（Google Brain統合前） の2つの研究グループから提案されました。\n投機的デコーディングの...",
+  "source": "zenn_feed",
+  "hash": "c0b3274e759cb7dd",
+  "collected_at": "2026-07-01T22:12:37.765451+00:00"
+}

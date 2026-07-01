@@ -1,0 +1,9 @@
+{
+  "title": "遅いのは SQL だと思ったら、別のところにあった",
+  "url": "https://zenn.dev/dress_code/articles/postgres-distinct-on-nested-loop",
+  "published": "2026-07-01T02:00:07+00:00",
+  "summary": "TL;DR\n\n\n はじめに\nこんにちは、Dress Code でプロダクトエンジニアをしている ないとー です！\nDress Code の技術力・思想・カルチャーを外に発信していくため、この7月にテックブログのアドベントカレンダー Dress Code Advent Calendar 2026/07 を開催します！本記事はその1日目です。PdM とエンジニアメンバーで、日々の設計・開発で得た知見やハマったこと、入社エントリやチームの工夫まで、技術・プロダクト問わず持ち寄っていくので、是非覗いていってください☺️\n私たちは DRESS CODE という、人事労務・情報システム・総務など...",
+  "source": "zenn_feed",
+  "hash": "a807d335f38ad9dc",
+  "collected_at": "2026-07-01T22:12:37.765500+00:00"
+}

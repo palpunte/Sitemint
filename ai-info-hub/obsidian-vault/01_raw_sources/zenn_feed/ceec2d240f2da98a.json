@@ -1,0 +1,9 @@
+{
+  "title": "Declarative Partial Updates を試してみるで～！(HTML を後から差し替える未来の API)",
+  "url": "https://zenn.dev/nyaomaru/articles/declarative-partial-updates",
+  "published": "2026-06-30T18:01:14+00:00",
+  "summary": "みなさん、こんにちは！\nオランダで熱帯夜の中、熱中症になりながらも world cup の応援をしていたフロントエンドエンジニアの @nyaomaru です！ 🫠⚽\nみなさんは普段どうやって frontend を開発しているでしょうか？\nReact / Vue / Svelte などを使った SPA で開発してますか？\nNext / Remix / Nuxt / Astro などを使った SSR / SSG / ISR で開発してますか？\nいろんな frontend の実現方法がありますが、今の frontend では、JavaScript を使って client 側で DOM を更新す...",
+  "source": "zenn_feed",
+  "hash": "ceec2d240f2da98a",
+  "collected_at": "2026-07-01T22:12:37.765580+00:00"
+}

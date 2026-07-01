@@ -1,0 +1,9 @@
+{
+  "title": "Automated Background Swapping for Robustness against Spurious Backgrounds",
+  "url": "http://arxiv.org/abs/2606.32018v1",
+  "published": "2026-06-30T17:50:24Z",
+  "summary": "Classifiers based on Deep Neural Networks exhibit strong performance across domains, yet can fail catastrophically if they rely on spurious correlations, i.e., features that are predictive of the target label in the training data but are not causally linked and thus fail to generalize. For the vision domain, many such spurious correlations manifest themselves within the background of the image, where only the foreground is predictive of the class label. In this paper, we introduce Automated Back",
+  "source": "arxiv",
+  "hash": "3e321ceac276612d",
+  "collected_at": "2026-07-01T22:12:37.765206+00:00"
+}

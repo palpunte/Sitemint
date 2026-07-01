@@ -1,0 +1,9 @@
+{
+  "title": "AdaJEPA: An Adaptive Latent World Model",
+  "url": "http://arxiv.org/abs/2606.32026v1",
+  "published": "2026-06-30T17:53:48Z",
+  "summary": "Latent world models enable planning from high-dimensional observations by predicting future states in a compact latent space. However, these models are typically kept frozen at test time: when their predictions become inaccurate, planning can fail, especially under test-time distribution shift. To address this, we propose AdaJEPA, an adaptive latent world model that performs test-time adaptation within the closed loop of model predictive control (MPC). After training, AdaJEPA plans and executes ",
+  "source": "arxiv",
+  "hash": "82c1fe47dedd48ea",
+  "collected_at": "2026-07-01T22:12:37.765180+00:00"
+}

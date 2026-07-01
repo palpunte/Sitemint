@@ -1,0 +1,9 @@
+{
+  "title": "Introspective Coupling: Self-Explanation Training Tracks Behavioral Change Despite Fixed Supervision",
+  "url": "http://arxiv.org/abs/2606.32038v1",
+  "published": "2026-06-30T17:59:32Z",
+  "summary": "When does training language models (LMs) to generate explanations of their predictions yield faithful introspection, rather than superficial imitation? We study LMs trained to explain which features of their inputs influenced their behavior, using models' counterfactual behavior on modified inputs as supervision. Surprisingly, we find that LMs trained on fixed counterfactual explanations derived from earlier checkpoints of themselves, or even from behaviorally similar models in different familie",
+  "source": "arxiv",
+  "hash": "c17a2c8794daef9f",
+  "collected_at": "2026-07-01T22:12:37.765144+00:00"
+}

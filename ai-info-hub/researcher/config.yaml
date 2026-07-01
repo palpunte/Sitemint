@@ -1,0 +1,205 @@
+# AIリサーチャー設定
+# 収集ソース定義・スコアリング閾値・キーワード
+
+# コストポリシー（ゼロコスト原則）
+cost_policy:
+  max_monthly_budget_jpy: 0
+  paid_services_allowed: false
+  free_alternatives_required: true
+
+# 収集ソース（プラグインベース）
+sources:
+  - name: arxiv
+    plugin: arxiv
+    enabled: true
+    priority: 10
+    schedule: "0 7 * * *"
+    params:
+      categories: ["cs.AI", "cs.CL", "cs.LG"]
+      max_results: 10
+
+  - name: hackernews_top
+    plugin: hackernews
+    enabled: true
+    priority: 8
+    schedule: "0 7 * * *"
+    params:
+      top_stories: 50
+      ai_keywords:
+        - "ai"
+        - "llm"
+        - "gpt"
+        - "claude"
+        - "gemini"
+        - "mistral"
+        - "llama"
+        - "agent"
+        - "machine learning"
+        - "neural"
+        - "transformer"
+        - "openai"
+        - "anthropic"
+        - "deepseek"
+        - "model"
+        - "inference"
+        - "fine-tun"
+      max_collect: 10
+
+  - name: zenn_feed
+    plugin: rss_feed
+    enabled: true
+    priority: 9
+    schedule: "0 7 * * *"
+    params:
+      url: "https://zenn.dev/feed"
+      max_items: 10
+      tags: ["ai"]
+
+  - name: techcrunch_ai
+    plugin: rss_feed
+    enabled: true
+    priority: 7
+    schedule: "0 7 * * *"
+    params:
+      url: "https://techcrunch.com/category/artificial-intelligence/feed/"
+      max_items: 5
+
+  - name: google_ai
+    plugin: rss_feed
+    enabled: true
+    priority: 6
+    schedule: "0 7 * * *"
+    params:
+      url: "https://blog.google/technology/ai/rss/"
+      max_items: 5
+
+  - name: openai
+    plugin: rss_feed
+    enabled: true
+    priority: 6
+    schedule: "0 7 * * *"
+    params:
+      url: "https://openai.com/blog/rss.xml"
+      max_items: 5
+
+  - name: anthropic
+    plugin: rss_feed
+    enabled: true
+    priority: 6
+    schedule: "0 7 * * *"
+    params:
+      url: "https://www.anthropic.com/news/rss.xml"
+      max_items: 5
+
+  - name: the_verge_ai
+    plugin: rss_feed
+    enabled: true
+    priority: 5
+    schedule: "0 7 * * *"
+    params:
+      url: "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+      max_items: 5
+
+# スコアリング設定（4軸重み付け）
+scoring:
+  weights:
+    ai_human_collab: 0.30
+    marketing_applicable: 0.25
+    roadmap_contribution: 0.25
+    timeliness: 0.20
+
+  thresholds:
+    major_insight: 1.5
+    daily_summary: 0.8
+    weekly_report: 0.3
+
+  keywords:
+    ai_human_collab:
+      - "human-ai"
+      - "human ai"
+      - "協調"
+      - "collaboration"
+      - "coworking"
+      - "assistant"
+      - "augmentation"
+      - "copilot"
+      - "agent"
+      - "agentic"
+      - "共働"
+      - "協働"
+      - "human-in-the-loop"
+      - "pair"
+    marketing_applicable:
+      - "marketing"
+      - "advertising"
+      - "adtech"
+      - "seo"
+      - "cvr"
+      - "conversion"
+      - "campaign"
+      - "brand"
+      - "customer"
+      - "personalization"
+      - "targeting"
+      - "conversion rate"
+      - "広告"
+      - "マーケティング"
+      - "集客"
+      - "engagement"
+      - "retention"
+      - "funnel"
+    roadmap_contribution:
+      - "startup"
+      - "open source"
+      - "release"
+      - "breakthrough"
+      - "research"
+      - "paper"
+      - "benchmark"
+      - "inference"
+      - "training"
+      - "fine-tuning"
+      - "rag"
+      - "multimodal"
+      - "reasoning"
+      - "tool use"
+      - "function calling"
+      - "オープンソース"
+      - "論文"
+      - "モデル"
+      - "api"
+      - "sdk"
+      - "framework"
+    timeliness:
+      - "launch"
+      - "announce"
+      - "new"
+      - "today"
+      - "today"
+      - "just"
+      - "released"
+      - "breaking"
+      - "urgent"
+      - "発表"
+      - "リリース"
+      - "最新"
+      - "update"
+      - "deprecated"
+      - "sunset"
+      - "end of life"
+
+# フィードバック設定
+feedback:
+  enabled: true
+  auto_adjust_priority: true
+  thumbs_up_priority_delta: 1
+  thumbs_down_priority_delta: -1
+
+# 出力設定
+output:
+  vault_dir: "ai-info-hub/obsidian-vault"
+  raw_dir: "01_raw_sources"
+  knowledge_dir: "02_knowledge_base"
+  daily_dir: "03_daily_summaries"
+  reports_dir: "04_reports"
+  assets_dir: "05_assets"

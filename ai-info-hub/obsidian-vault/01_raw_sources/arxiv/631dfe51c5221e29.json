@@ -1,0 +1,9 @@
+{
+  "title": "Freeform Preference Learning for Robotic Manipulation",
+  "url": "http://arxiv.org/abs/2606.32027v1",
+  "published": "2026-06-30T17:54:02Z",
+  "summary": "Reward design remains a central bottleneck for autonomous robot policy improvement, especially in long-horizon manipulation tasks where sparse success labels provide too little signal and binary preferences collapse many competing notions of quality into one ambiguous signal. We introduce Freeform Preference Learning (FPL), a method for learning robot policies from freeform human preferences. Rather than asking annotators which of two trajectories is better overall, FPL lets them define natural-",
+  "source": "arxiv",
+  "hash": "631dfe51c5221e29",
+  "collected_at": "2026-07-01T22:12:37.765175+00:00"
+}

@@ -1,0 +1,9 @@
+{
+  "title": "Generative Skill Composition for LLM Agents",
+  "url": "http://arxiv.org/abs/2606.32025v1",
+  "published": "2026-06-30T17:53:09Z",
+  "summary": "Recent LLM agents benefit from skills for solving complex tasks. Skills encapsulate modular packages of procedural knowledge and instructions for performing specialized tasks, such as setting up a sandboxed environment, running a test suite, or refactoring a function across multiple files. As skill libraries grow and become reusable across tasks and domains, selecting an appropriate skill composition has emerged as a central bottleneck. Existing approaches fall into two categories. One exposes t",
+  "source": "arxiv",
+  "hash": "4c2c1d91f6638792",
+  "collected_at": "2026-07-01T22:12:37.765184+00:00"
+}
