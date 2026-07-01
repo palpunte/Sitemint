@@ -1,0 +1,11 @@
+2026-07-01 22:33:49,048 [INFO] === AIリサーチャー精査開始 ===
+2026-07-01 22:33:49,049 [INFO] 読み込みエントリ数: 47
+2026-07-01 22:33:49,050 [INFO] === 分類結果 ===
+2026-07-01 22:33:49,050 [INFO]   major_insight: 0件
+2026-07-01 22:33:49,050 [INFO]   daily_summary: 0件
+2026-07-01 22:33:49,050 [INFO]   weekly_report: 16件
+2026-07-01 22:33:49,050 [INFO]   low_priority: 31件
+2026-07-01 22:33:49,050 [INFO] === 重大インサイト: 0件 ===
+2026-07-01 22:33:49,051 [INFO] スコア結果保存: /tmp/corp/ai-info-hub/researcher/researcher_scored.jsonl
+2026-07-01 22:33:49,051 [INFO] サマリー保存: /tmp/corp/ai-info-hub/researcher/score_summary.json
+2026-07-01 22:33:49,051 [INFO] === 精査正常終了 ===
