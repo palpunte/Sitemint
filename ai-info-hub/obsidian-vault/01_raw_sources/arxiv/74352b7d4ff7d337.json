@@ -1,0 +1,9 @@
+{
+  "title": "Is One Layer Enough? Training A Single Transformer Layer Can Match Full-Parameter RL Training",
+  "url": "http://arxiv.org/abs/2607.01232v1",
+  "published": "2026-07-01T17:59:54Z",
+  "summary": "Reinforcement learning (RL) has become a central component of post-training large language models (LLMs), yet little is understood about how RL adaptation is distributed across transformer layers. Existing approaches typically update all model parameters uniformly, implicitly assuming that every layer contributes similarly to the gains obtained during RL post-training. In this work, we challenge this assumption through a systematic layer-wise study of RL training. Surprisingly, we find that trai",
+  "source": "arxiv",
+  "hash": "74352b7d4ff7d337",
+  "collected_at": "2026-07-02T21:02:04.571613+00:00"
+}

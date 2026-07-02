@@ -1,0 +1,9 @@
+{
+  "title": "非エンジニアがMulmoClaudeで自分専用アプリを作ってみた",
+  "url": "https://zenn.dev/kusui26/articles/96f7ba8b7efd56",
+  "published": "2026-07-01T12:00:08+00:00",
+  "summary": "はじめに\n私は普段、鉄道業界で働いています。需要予測モデルの開発などのデータ分析の仕事をしていますが、非エンジニアになります。そんな私が、MulmoClaudeを触り始めて10日ほどで、自分専用のアプリをいくつか作ることができたので、共有になります。\n!\nMulmoClaudeについて知りたい方は、以下の開発者の中島聡さんの動画や公式レポジトリをご参照ください。\n\nLLMが主役の「自分専用アプリ」MulmoClaude デモ\n誰でも作れる！自分専用データベースアプリ。MulmoClaude\n自分専用のW杯アプリをMulmoClaudeで作ってみた\nMulmoClaude 公式リポジト...",
+  "source": "zenn_feed",
+  "hash": "e293f9316136f958",
+  "collected_at": "2026-07-02T21:02:04.572015+00:00"
+}

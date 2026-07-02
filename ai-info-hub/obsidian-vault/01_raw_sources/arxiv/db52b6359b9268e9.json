@@ -1,0 +1,9 @@
+{
+  "title": "FurnitureVLA: Learning Long-Horizon Bimanual Furniture Assembly with Vision-Language-Action Model",
+  "url": "http://arxiv.org/abs/2607.01212v1",
+  "published": "2026-07-01T17:51:21Z",
+  "summary": "Current work on robot furniture assembly mostly focuses on toy-scale settings or single-arm manipulation. We introduce FurnitureVLA, the first systematic study of real-scale bimanual furniture assembly using Vision-Language-Action models (VLAs). We formalize the task, develop a scalable simulation pipeline for expert data generation and evaluation, and build a VR teleoperation system for single-operator bimanual control to collect high-quality real-world demonstrations. To address extreme long-h",
+  "source": "arxiv",
+  "hash": "db52b6359b9268e9",
+  "collected_at": "2026-07-02T21:02:04.571725+00:00"
+}

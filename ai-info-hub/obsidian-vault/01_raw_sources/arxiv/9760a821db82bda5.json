@@ -1,0 +1,9 @@
+{
+  "title": "TiRex-2: Generalizing TiRex to Multivariate Data and Streaming",
+  "url": "http://arxiv.org/abs/2607.01204v1",
+  "published": "2026-07-01T17:45:04Z",
+  "summary": "We introduce TiRex-2, a recurrent xLSTM-based time series foundation model that generalizes the univariate TiRex to multivariate forecasting with both past and future covariates. Real-world forecasting is inherently sequential: observations arrive continuously, variables evolve jointly, and a subset of covariates is known ahead of time. Existing Transformer-based time series foundation models capture cross-variate dependencies but incur quadratic complexity in context length and require full-his",
+  "source": "arxiv",
+  "hash": "9760a821db82bda5",
+  "collected_at": "2026-07-02T21:02:04.571777+00:00"
+}

@@ -1,0 +1,9 @@
+{
+  "title": "Are Performance-Optimization Benchmarks Reliably Measuring Coding Agents?",
+  "url": "http://arxiv.org/abs/2607.01211v1",
+  "published": "2026-07-01T17:50:48Z",
+  "summary": "Repository-level performance-optimization benchmarks such as GSO, SWE-Perf and SWE-fficiency evaluate coding agents by applying patches to real repositories and comparing runtime against unoptimized baselines and official reference patches. Their leaderboard scores are increasingly used as evidence of coding-agent progress, but those scores can conflate runtime instability, benchmark-specific scoring rules, and how many tasks are already solved by at least one public submission. We audit these i",
+  "source": "arxiv",
+  "hash": "e7c08d15ce3b8c70",
+  "collected_at": "2026-07-02T21:02:04.571746+00:00"
+}

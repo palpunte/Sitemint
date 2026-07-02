@@ -1,0 +1,9 @@
+{
+  "title": "Distill to Detect: Exposing Stealth Biases in LLMs through Cartridge Distillation",
+  "url": "http://arxiv.org/abs/2607.01208v1",
+  "published": "2026-07-01T17:46:33Z",
+  "summary": "Language models deployed in high-stakes roles can potentially favor certain entities, brands, or viewpoints, steering user decisions at scale. Such preferential biases can be introduced by any actor in the model's supply chain and are most dangerous when the model reveals its preference only on the relevant topic while behaving identically to its unmodified base on all other inputs. Recent work has shown that these biases can transfer through context distillation on semantically unrelated data, ",
+  "source": "arxiv",
+  "hash": "f7321d7de696ab0a",
+  "collected_at": "2026-07-02T21:02:04.571762+00:00"
+}
