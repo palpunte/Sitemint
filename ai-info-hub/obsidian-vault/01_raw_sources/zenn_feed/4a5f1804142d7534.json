@@ -1,0 +1,9 @@
+{
+  "title": "AgentCore で Agent をプロダクション利用する際の実装ノウハウ (AWS Summit Japan 2026)",
+  "url": "https://zenn.dev/aws_japan/articles/006-aws-specialist-agent",
+  "published": "2026-07-02T22:21:57+00:00",
+  "summary": "はじめに\nAWS Japan AI/ML Specialist Solutions Architect の Kujirada です。\nAWS Summit Japan 2026 にて、「Bedrock AgentCore で実現するAIエージェントの最前線」というタイトルでブース (A105) を出展させていただき、ブース展示用に AWS Specialist Agent を開発しました。これは、AWS に関することなら何でも解説できる Agent で、Amazon Bedrock AgentCore の機能や、先日の AWS Summit New York 2026 で公開された新...",
+  "source": "zenn_feed",
+  "hash": "4a5f1804142d7534",
+  "collected_at": "2026-07-03T21:09:33.112564+00:00"
+}

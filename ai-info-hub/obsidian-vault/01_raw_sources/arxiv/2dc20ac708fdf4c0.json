@@ -1,0 +1,9 @@
+{
+  "title": "Controllable Sim Agents with Behavior Latents",
+  "url": "http://arxiv.org/abs/2607.02496v1",
+  "published": "2026-07-02T17:55:39Z",
+  "summary": "Realistic traffic simulation requires agents that imitate logged behavior and can also be steered along interpretable axes. Such controllability enables engineers to isolate variables, reproduce specific edge cases, and test autonomous systems without real-world risk. We introduce Controllable Neural Variational Agents (CNeVA), a controllable simulated-agent framework that learns to infer a per-agent Gaussian behavior latent from per-channel discounted returns via a closed-form conjugate variati",
+  "source": "arxiv",
+  "hash": "2dc20ac708fdf4c0",
+  "collected_at": "2026-07-03T21:09:33.112492+00:00"
+}

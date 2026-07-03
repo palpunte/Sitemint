@@ -1,0 +1,14 @@
+2026-07-03 21:20:16,098 [INFO] === AIリサーチャー週次レポート生成開始 ===
+2026-07-03 21:20:16,098 [INFO] 日次レポート検出: 3件
+2026-07-03 21:20:16,098 [INFO]   2026-07-01_daily_report.md: major=0, daily=5, weekly=6
+2026-07-03 21:20:16,098 [INFO]   2026-07-02_daily_report.md: major=1, daily=9, weekly=6
+2026-07-03 21:20:16,099 [INFO]   2026-07-03_daily_report.md: major=1, daily=20, weekly=6
+2026-07-03 21:20:16,099 [INFO] 週次レポート生成完了: /tmp/corp/ai-info-hub/obsidian-vault/04_reports/2026-07-03_weekly_report.md
+2026-07-03 21:20:16,099 [INFO] === 週次レポート生成正常終了 ===
+2026-07-03 21:36:13,201 [INFO] === AIリサーチャー週次レポート生成開始 ===
+2026-07-03 21:36:13,201 [INFO] 日次レポート検出: 3件
+2026-07-03 21:36:13,201 [INFO]   2026-07-01_daily_report.md: major=0, daily=5, weekly=6
+2026-07-03 21:36:13,201 [INFO]   2026-07-02_daily_report.md: major=1, daily=9, weekly=6
+2026-07-03 21:36:13,202 [INFO]   2026-07-03_daily_report.md: major=1, daily=20, weekly=6
+2026-07-03 21:36:13,202 [INFO] 週次レポート生成完了: /tmp/corp/ai-info-hub/obsidian-vault/04_reports/2026-07-03_weekly_report.md
+2026-07-03 21:36:13,202 [INFO] === 週次レポート生成正常終了 ===

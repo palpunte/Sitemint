@@ -1,0 +1,9 @@
+{
+  "title": "Show HN: ctx – Search the coding agent history already on your machine",
+  "url": "https://github.com/ctxrs/ctx",
+  "published": "2026-07-02T15:58:32+00:00",
+  "summary": "Coding agents don&#x27;t have long-term memory.<p>But you do have months of full-fidelity agent transcripts stored on your machine.<p>A simple solution that goes a long way: ingest those transcripts and logs into a structured SQLite database, then search them with ranked text match. Everything is fully local and doesn&#x27;t require anything fancy like a graph database or hosted memory service.<p>This is the idea behind ctx, a Rust CLI that handles the ingestion and searching.<p>We give our agen",
+  "source": "hackernews_top",
+  "hash": "e308de404526d984",
+  "collected_at": "2026-07-03T21:09:33.112539+00:00"
+}

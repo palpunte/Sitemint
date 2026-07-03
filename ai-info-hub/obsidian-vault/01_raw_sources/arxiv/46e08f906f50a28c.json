@@ -1,0 +1,9 @@
+{
+  "title": "Distributed Attacks in Persistent-State AI Control",
+  "url": "http://arxiv.org/abs/2607.02514v1",
+  "published": "2026-07-02T17:59:56Z",
+  "summary": "As AI coding agents become more autonomous, they increasingly ship code iteratively, with the codebase persisting across sessions. This persistence creates a new attack surface: a misaligned or prompt-injected agent can distribute attacks across pull requests (PRs) and time its payload for the PR with the best natural cover. To study the resulting dynamics, we introduce Iterative VibeCoding, a setting for AI control, the study of safely deploying capable but potentially untrusted AI. In Iterativ",
+  "source": "arxiv",
+  "hash": "46e08f906f50a28c",
+  "collected_at": "2026-07-03T21:09:33.112440+00:00"
+}

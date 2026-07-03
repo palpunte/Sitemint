@@ -1,11 +1,11 @@
 {
-  "scored_at": "2026-07-02T22:30:31.697971+00:00",
-  "total_entries": 88,
+  "scored_at": "2026-07-03T21:36:02.222806+00:00",
+  "total_entries": 124,
   "categories": {
     "major_insight": 0,
     "daily_summary": 1,
-    "weekly_report": 25,
-    "low_priority": 62
+    "weekly_report": 44,
+    "low_priority": 79
   },
   "major_insights_count": 0,
   "major_insights": []

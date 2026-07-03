@@ -1,0 +1,9 @@
+{
+  "title": "Beyond Adam: SOAP and Muon for Faster, Label-Efficient Training of Machine Learning Interatomic Potentials",
+  "url": "http://arxiv.org/abs/2607.02499v1",
+  "published": "2026-07-02T17:57:31Z",
+  "summary": "Machine learning interatomic potentials (MLIPs) have become a hallmark of AI for scientific simulation. While efforts on new architectures and datasets have led to increasingly accurate and general models, the choice of optimizer for training has largely remained unexplored, defaulting to Adam and its variants in the community. Here, we implement and systematically compare a class of recently proposed matrix-structured optimizers, including Muon, SOAP, and the hybrid SOAP-Muon, for training Nequ",
+  "source": "arxiv",
+  "hash": "d07692c708315fba",
+  "collected_at": "2026-07-03T21:09:33.112488+00:00"
+}

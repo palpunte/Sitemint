@@ -1,0 +1,9 @@
+{
+  "title": "Claude Code の質問ダイアログが勝手にタイムアウトするのを無効化する",
+  "url": "https://zenn.dev/ytkdm/articles/claude-code-askuserquestion-timeout",
+  "published": "2026-07-02T13:21:36+00:00",
+  "summary": "困っていたこと\nClaude Code には、作業の途中でユーザーに選択式の質問を出す AskUserQuestion という仕組みがあります。\n\n最近のバージョンで、この質問ダイアログを放置すると 60 秒で勝手にタイムアウトして先に進んでしまう ようになりました。画面には次のようなカウントダウンが出ます。\nauto-continue in 20s · any key to stay\nタイムアウトすると、モデル側には「ユーザーは離席中のようなので、自分の判断で進めてよい」という趣旨の tool_result が返り、こちらが選んでいない選択肢のままエージェントが走り出します。\n\n1...",
+  "source": "zenn_feed",
+  "hash": "24a5cda832815a36",
+  "collected_at": "2026-07-03T21:09:33.112573+00:00"
+}

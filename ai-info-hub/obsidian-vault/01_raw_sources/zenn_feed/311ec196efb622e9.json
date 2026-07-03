@@ -1,0 +1,9 @@
+{
+  "title": "Snowflakeの開発にCoCo(旧Cortex Code)をおすすめする理由",
+  "url": "https://zenn.dev/dataheroes/articles/why-coco-for-snowflake-dev",
+  "published": "2026-07-03T05:22:27+00:00",
+  "summary": "この記事について\nCoCo（旧Cortex Code）は使えば便利なのに、汎用のコーディングエージェントと何が違うのかがあまり知られていないと感じています。もったいないので、実際に使っている立場から整理してみます。特に以下の疑問を持っている人に向けて書いています。\n\n使い慣れたコーディングエージェントがあるのに、わざわざCoCoを使う理由がわからない\n汎用のコーディングエージェントはサブスク定額なのに対して、CoCoは従量課金。費用対効果が合うのか不安\n結局同じ汎用モデル（Claude等）が裏で動いているなら、別にCoCoじゃなくてよくないか\nSnowflakeの知識なんてAGENT...",
+  "source": "zenn_feed",
+  "hash": "311ec196efb622e9",
+  "collected_at": "2026-07-03T21:09:33.112545+00:00"
+}

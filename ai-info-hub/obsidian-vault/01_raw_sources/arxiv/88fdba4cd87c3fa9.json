@@ -1,0 +1,9 @@
+{
+  "title": "ReContext: Recursive Evidence Replay as LLM Harness for Long-Context Reasoning",
+  "url": "http://arxiv.org/abs/2607.02509v1",
+  "published": "2026-07-02T17:59:26Z",
+  "summary": "Understanding and reasoning over long contexts has become a key requirement for deploying large language models (LLMs) in realistic applications. Although recent LLMs support increasingly long context windows, they often fail to use relevant evidence that is already present in the input, revealing a gap between context access and effective context utilization. In this work, we propose Recursive Evidence Replay as LLM Harness for Long-Context Reasoning (RECONTEXT), a training-free inference metho",
+  "source": "arxiv",
+  "hash": "88fdba4cd87c3fa9",
+  "collected_at": "2026-07-03T21:09:33.112467+00:00"
+}

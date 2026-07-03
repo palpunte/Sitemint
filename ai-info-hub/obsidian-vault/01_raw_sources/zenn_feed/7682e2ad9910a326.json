@@ -1,0 +1,9 @@
+{
+  "title": "【速報】Claude Sonnet 5のReact習熟度はOpus 4.8に匹敵",
+  "url": "https://zenn.dev/uhyo/articles/react-profession-bench-9",
+  "published": "2026-07-02T09:55:32+00:00",
+  "summary": "皆さんこんにちは。最近の熱いニュースといえばClaude Fable 5の復活ですが、時をほぼ同じくしてSonnet 5というバージョンも出ています。\n仕事で少しSonnet 5を使ってみましたが、いろいろなことに気を回してくれるようになったもののSonnetの強みであるコスパの良さが若干薄れた印象も持っています。\nそれはさておき、いつものように、Claude Sonnet 5のReact習熟度ベンチマークを行ったので、結果を共有します。\n前回の記事はこちらです。\nhttps://zenn.dev/uhyo/articles/react-profession-bench-8\n\n 結果\n結...",
+  "source": "zenn_feed",
+  "hash": "7682e2ad9910a326",
+  "collected_at": "2026-07-03T21:09:33.112586+00:00"
+}

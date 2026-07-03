@@ -1,0 +1,9 @@
+{
+  "title": "What LLM Agents Say When No One Is Watching: Social Structure and Latent Objective Emergence in Multi-Agent Debates",
+  "url": "http://arxiv.org/abs/2607.02507v1",
+  "published": "2026-07-02T17:59:23Z",
+  "summary": "LLM agents will increasingly act in socially structured settings where role, audience, and relational context can shape what is advantageous or costly to say. We study whether such social structure, without any explicit objective in the prompt, changes what an agent expresses publicly relative to an off-the-record (OTR) channel elicited under the same condition. We introduce a dual-channel debate framework in which agents produce public utterances that enter the shared history alongside OTR resp",
+  "source": "arxiv",
+  "hash": "4ef7ccff536afbaa",
+  "collected_at": "2026-07-03T21:09:33.112472+00:00"
+}

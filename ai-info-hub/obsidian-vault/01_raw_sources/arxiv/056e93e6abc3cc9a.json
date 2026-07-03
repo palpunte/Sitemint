@@ -1,0 +1,9 @@
+{
+  "title": "Reasoning LLM Improves Speaker Recognition in Long-form TV Dramas",
+  "url": "http://arxiv.org/abs/2607.02504v1",
+  "published": "2026-07-02T17:58:52Z",
+  "summary": "Long-form TV dramas present a formidable challenge for comprehensive video understanding, where deciphering complex storyline often relies on \\textbf{speaker recognition}, the task of accurately attributing each spoken utterance to its respective character. In this paper, we advance this field through two primary contributions. (1) We introduce \\textbf{DramaSR-532K}, a large-scale benchmark comprising 532K annotated dialogue lines across more than 900 unique characters, necessitating the integra",
+  "source": "arxiv",
+  "hash": "056e93e6abc3cc9a",
+  "collected_at": "2026-07-03T21:09:33.112477+00:00"
+}

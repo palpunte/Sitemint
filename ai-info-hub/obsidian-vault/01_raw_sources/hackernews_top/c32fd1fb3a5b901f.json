@@ -1,0 +1,9 @@
+{
+  "title": "Show HN: CLI that helps AI agents avoid vulnerable dependencies",
+  "url": "https://github.com/clidey/deptrust",
+  "published": "2026-07-01T20:51:47+00:00",
+  "summary": "deptrust is a CLI that checks package versions for known vulnerabilities across npm, PyPI, crates.io, Go modules, RubyGems, NuGet, Maven, Packagist, pub.dev, CocoaPods, Hex.pm, Hackage, GitHub Actions, and more.<p>It runs locally as a CLI and as an MCP server. It calls public package registry and OSV APIs directly; there is no hosted deptrust service.<p>I built this because AI coding agents kept suggesting outdated or vulnerable package versions. I kept having to manually tell tools like Claude ",
+  "source": "hackernews_top",
+  "hash": "c32fd1fb3a5b901f",
+  "collected_at": "2026-07-03T21:09:33.112530+00:00"
+}
