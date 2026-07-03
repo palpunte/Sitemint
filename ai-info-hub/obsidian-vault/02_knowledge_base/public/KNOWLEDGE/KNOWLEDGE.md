@@ -4,8 +4,8 @@ filename: KNOWLEDGE.md
 category: knowledge
 classification: public
 priority: 9
-tags: [knowledge, public, culture, human, automation, seo, agent, advertising]
-collected_at: 2026-07-01T23:07:40
+tags: [knowledge, public, marketing, operations, advertising, agent, strategy, human]
+collected_at: 2026-07-02T23:04:43
 hash: 0594ec4f60e3
 ---
 

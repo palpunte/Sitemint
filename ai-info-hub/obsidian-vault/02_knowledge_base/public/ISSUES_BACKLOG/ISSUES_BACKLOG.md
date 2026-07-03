@@ -4,8 +4,8 @@ filename: ISSUES_BACKLOG.md
 category: tasks
 classification: public
 priority: 7
-tags: [tasks, public, culture, human, automation, agent, issues, ai]
-collected_at: 2026-07-01T23:07:40
+tags: [tasks, public, automation, operations, agent, strategy, human, ai]
+collected_at: 2026-07-02T23:04:43
 hash: 58d6bb8a2c74
 ---
 

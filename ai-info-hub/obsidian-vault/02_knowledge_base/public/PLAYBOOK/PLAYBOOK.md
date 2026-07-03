@@ -4,8 +4,8 @@ filename: PLAYBOOK.md
 category: playbook
 classification: public
 priority: 8
-tags: [playbook, public, automation, human, ai, strategy, operations]
-collected_at: 2026-07-01T23:07:40
+tags: [playbook, public, operations, strategy, human, ai, automation]
+collected_at: 2026-07-02T23:04:43
 hash: 4afbca6ece4a
 ---
 

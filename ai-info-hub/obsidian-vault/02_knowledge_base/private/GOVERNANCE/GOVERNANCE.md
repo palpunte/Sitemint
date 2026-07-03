@@ -4,8 +4,8 @@ filename: GOVERNANCE.md
 category: governance
 classification: private
 priority: 8
-tags: [governance, private, culture, human, automation, solution, ai, strategy]
-collected_at: 2026-07-01T23:07:40
+tags: [governance, private, operations, strategy, human, ai, automation, solution]
+collected_at: 2026-07-02T23:04:43
 hash: 38f8950d8cd8
 ---
 

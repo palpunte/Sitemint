@@ -4,8 +4,8 @@ filename: OPERATIONS.md
 category: operations
 classification: public
 priority: 8
-tags: [operations, public, human, automation, agent, ai, strategy, operations]
-collected_at: 2026-07-01T23:07:40
+tags: [operations, public, operations, agent, strategy, human, ai, automation]
+collected_at: 2026-07-02T23:04:43
 hash: 21e66e6e976a
 ---
 

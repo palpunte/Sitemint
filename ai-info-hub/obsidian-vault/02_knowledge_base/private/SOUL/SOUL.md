@@ -4,8 +4,8 @@ filename: SOUL.md
 category: culture
 classification: private
 priority: 10
-tags: [culture, private, human, agent, ai, strategy, collaboration, operations]
-collected_at: 2026-07-01T23:07:40
+tags: [culture, private, operations, agent, strategy, human, ai, collaboration]
+collected_at: 2026-07-02T23:04:43
 hash: fbbed07f4fe5
 ---
 

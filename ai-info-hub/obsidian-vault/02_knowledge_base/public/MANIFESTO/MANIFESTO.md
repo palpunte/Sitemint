@@ -4,8 +4,8 @@ filename: MANIFESTO.md
 category: culture
 classification: public
 priority: 10
-tags: [culture, public, gpt, human, automation, solution, issues, ai]
-collected_at: 2026-07-01T23:07:40
+tags: [culture, public, marketing, human, ai, gpt, issues, solution]
+collected_at: 2026-07-02T23:04:43
 hash: c9497a485400
 ---
 
